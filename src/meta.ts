@@ -1,5 +1,5 @@
 export const META = {
   name: "@runapi.ai/gpt-4o-image-mcp",
-  version: "0.2.0",
+  version: "0.2.1",
   lineSlug: "gpt-4o-image"
 } as const;
